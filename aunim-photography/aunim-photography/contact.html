@@ -1,187 +1,128 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="light">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Book Now | Mahdiuzzaman Aunim Photography</title>
-<meta name="description" content="Book Mahdiuzzaman Aunim for your wedding in Denmark, Bangladesh, or destination. Preview, download, and send your booking inquiry in one place.">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="css/style.css">
-<script>
-  // Defined inline (not in main.js) so it exists before any <img onerror> fires
-  window.handlePhotoError = function (imgEl) {
-    var wrap = imgEl.closest(".photo");
-    if (wrap) wrap.classList.add("img-missing");
-  };
-</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Send a wedding photography inquiry.">
+    <meta name="color-scheme" content="light dark">
+    <title>Contact | Aunim Photography</title>
+    <link rel="icon" href="images/favicon.svg">
+    <script src="js/preferences.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/translations.js"></script>
+    <script defer src="js/config.js"></script>
+    <script defer src="js/main.js"></script>
 </head>
-<body>
 
-<header class="site-header">
-  <a href="index.html" class="brand">Aunim <small>Photography</small></a>
-  <nav class="nav-links">
-    <a href="index.html">Home</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="prices.html">Prices</a>
-    <a href="about.html">About</a>
-    <a href="contact.html" class="active">Contact</a>
-    <a href="contact.html" class="btn btn-teal nav-book">Book Now</a>
-  </nav>
-  <div class="nav-right">
-    <a href="contact.html" class="btn btn-primary">Book Now</a>
-    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-  </div>
-</header>
-
-<section class="section contact-hero bg-coffee reveal">
-  <div class="section-inner">
-    <span class="eyebrow" style="color:var(--fawn)">Let's Talk</span>
-    <h1 style="font-size:clamp(2.4rem,5vw,3.6rem); color:var(--cream)">Tell me about<br class="italic"> your day.</h1>
-    <p class="lede" style="color:var(--beige)">Fill in the form below to preview your inquiry, then download it, email it, or send it straight to WhatsApp — whichever is easiest for you.</p>
-  </div>
-</section>
-
-<section class="section-tight bg-cream reveal">
-  <div class="section-inner contact-grid">
-
-    <aside class="contact-info">
-      <h3>Reach Aunim Directly</h3>
-      <div class="contact-line">
-        <span class="icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6l9 6 9-6M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg></span>
-        <a href="#" data-email-link data-email-text="true">hello@aunimphotography.com</a>
-      </div>
-      <div class="contact-line">
-        <span class="icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.87 9.87 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7-1.87-1.87-4.36-2.9-7-2.9z"/></svg></span>
-        <a href="#" data-wa-link target="_blank">Chat on WhatsApp</a>
-      </div>
-      <div class="contact-line">
-        <span class="icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.1-9.3-10.2C1.1 7.5 2.8 4 6.2 4c1.9 0 3.3 1 4 2.4.7-1.4 2.1-2.4 4-2.4 3.4 0 5.1 3.5 3.5 6.8C19.2 14.9 12 21 12 21z"/></svg></span>
-        <span>Based in Dhaka · Relocating to Denmark, 2026</span>
-      </div>
-      <p style="margin-top:20px; font-size:0.85rem; color:rgba(251,246,238,0.75)">Available for weddings across Denmark, Europe, and South Asia. Replies typically within a few hours.</p>
-      <div class="social-row">
-        <a href="#" data-ig-link target="_blank" aria-label="Instagram"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
-        <a href="#" data-fb-link target="_blank" aria-label="Facebook"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 9h3V6h-3c-2 0-3.5 1.5-3.5 3.5V12H8v3h2.5v6h3v-6H16l.5-3h-3V9.7c0-.4.3-.7.7-.7z"/></svg></a>
-        <a href="#" data-threads-link target="_blank" aria-label="Threads"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c5 0 7.5 3 7.5 7.5S17 20 12 20c-3.5 0-6-1.6-6-4.2 0-2.5 2.2-3.8 5.3-3.8 1.4 0 2.7.3 3.5.7 0-2-1-3.3-3-3.3-1.3 0-2.3.5-3 1.4"/></svg></a>
-      </div>
-    </aside>
-
-    <div class="form-card">
-      <span class="eyebrow">Booking Inquiry</span>
-      <h3 style="margin-top:10px">Preview before you send</h3>
-      <p style="font-size:0.88rem; color:var(--coffee); margin-bottom:26px">This won't send anything yet — you'll see a full preview first, with the option to download it or send it your way.</p>
-
-      <form id="bookingForm" novalidate>
-        <div class="form-row">
-          <div class="field">
-            <label for="name">Full Name</label>
-            <input type="text" id="name" name="name" required placeholder="e.g. Rafi &amp; Nabila">
-          </div>
-          <div class="field">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required placeholder="you@email.com">
-          </div>
+<body data-page="contact"><a data-i18n="skip" href="#main" class="skip">Skip to content</a>
+    <header class="header">
+        <div class="header-inner"><a href="index.html" class="brand"
+                aria-label="Aunim Photography">aunim<span>.</span><small>PHOTOGRAPHY</small></a>
+            <nav id="nav" class="nav" aria-label="Main navigation"><a data-i18n="nav.index" href="index.html">Home</a><a
+                    data-i18n="nav.portfolio" href="portfolio.html">Stories</a><a data-i18n="nav.prices"
+                    href="prices.html">Investment</a><a data-i18n="nav.about" href="about.html">About</a><a
+                    data-i18n="nav.contact" href="contact.html" aria-current="page">Contact</a></nav>
+            <div class="tools">
+                <div class="languages" role="group" aria-label="Language"><button type="button" data-lang="en"
+                        aria-label="English">EN</button><span>/</span><button type="button" data-lang="da"
+                        aria-label="Dansk">DA</button></div><button class="icon-button theme-toggle" type="button"
+                    aria-label="Switch theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.4">
+                        <circle cx="12" cy="12" r="4" />
+                        <path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2" />
+                    </svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                        <path d="M20.5 15.3A9 9 0 0 1 8.7 3.5 9 9 0 1 0 20.5 15.3Z" />
+                    </svg></button><button class="icon-button menu-toggle" aria-controls="nav" aria-expanded="false"
+                    aria-label="Open menu"><span></span><span></span></button>
+            </div>
         </div>
-        <div class="form-row">
-          <div class="field">
-            <label for="phone">Phone / WhatsApp</label>
-            <input type="tel" id="phone" name="phone" required placeholder="+880 1XXX XXXXXX">
-          </div>
-          <div class="field">
-            <label for="eventDate">Wedding / Event Date</label>
-            <input type="date" id="eventDate" name="eventDate">
-          </div>
+    </header>
+    <main id="main">
+        <section class="pagehead wrap">
+            <p data-i18n="contact.k" class="eyebrow">04 / Get in touch</p>
+            <h1 data-i18n="contact.h" class="">Every story begins somewhere.</h1>
+            <p data-i18n="contact.p" class="lede">I’d love to hear what you’re dreaming of.</p>
+        </section>
+        <section class="wrap contact-grid">
+            <aside>
+                <p data-i18n="contact.k" class="eyebrow">A note from Aunim</p>
+                <h2 data-i18n="contact.h" class="">Let’s make it personal.</h2>
+                <p data-i18n="contact.p" class="">A date, a place, a little about you. There’s no need to have
+                    everything figured out.</p>
+                <div class="contact-links"><a data-contact="email" class="link"><span data-i18n="contact.email">Email
+                            the studio ↗</span></a><a data-contact="whatsapp" target="_blank" rel="noopener noreferrer"
+                        class="link">WhatsApp ↗</a></div>
+                <figure class="photo contact-photo">
+                    <div class="placeholder"><span class="placeholder-mark">A.</span><span
+                            data-i18n="placeholder">Photograph to be added</span><small>images/contact.jpg</small></div>
+                    <img src="images/contact.jpg" data-alt="photo.contact" alt="A quiet wedding detail" loading="lazy"
+                        decoding="async">
+                </figure>
+            </aside>
+            <form id="booking" class="form">
+                <div class="field"><label data-i18n="field.name" for="name">Your names</label><input id="name"
+                        name="name" type="text" required data-placeholder="ph.name" placeholder="e.g. Anna &amp; Emil"
+                        maxlength="200"></div>
+                <div class="field"><label data-i18n="field.email" for="email">Email address</label><input id="email"
+                        name="email" type="email" required data-placeholder="ph.email" placeholder="you@example.com"
+                        maxlength="200"></div>
+                <div class="field"><label data-i18n="field.phone" for="phone">Phone (optional)</label><input id="phone"
+                        name="phone" type="tel" data-placeholder="ph.phone" placeholder="+45 …" maxlength="200"></div>
+                <div class="field"><label data-i18n="field.date" for="date">Celebration date</label><input id="date"
+                        name="date" type="date" data-placeholder="ph.date" placeholder="" maxlength="200"></div>
+                <div class="field"><label data-i18n="field.location" for="location">Location / venue</label><input
+                        id="location" name="location" type="text" data-placeholder="ph.location"
+                        placeholder="City, venue or country" maxlength="200"></div>
+                <div class="field"><label data-i18n="field.guests" for="guests">Approximate guests</label><input
+                        id="guests" name="guests" type="number" min="1" max="100000" data-placeholder="ph.guests"
+                        placeholder="e.g. 80" maxlength="200"></div>
+                <div class="field full"><label data-i18n="field.package" for="package">Interested in</label><select
+                        name="package" id="package">
+                        <option data-i18n="package.unsure" value="unsure">Not sure yet</option>
+                        <option data-i18n="package.intimate" value="intimate">The intimate story</option>
+                        <option data-i18n="package.signature" value="signature">The signature day</option>
+                        <option data-i18n="package.editorial" value="editorial">The editorial feature</option>
+                    </select></div>
+                <div class="field full"><label data-i18n="field.message" for="message">Tell me a little about your
+                        plans</label><textarea id="message" name="message" rows="5" maxlength="4000"></textarea></div>
+                <div class="full">
+                    <p data-i18n="form.note" class="fineprint">Nothing is sent automatically. Review your inquiry, then
+                        choose email, WhatsApp or print / save as PDF.</p><button data-i18n="form.submit" type="submit"
+                        class="button solid">Preview inquiry ↗</button>
+                </div>
+            </form>
+        </section>
+        <dialog id="inquiry-dialog" class="inquiry">
+            <div class="dialog-head">
+                <h2 data-i18n="form.preview" class="">Your inquiry</h2><button class="icon-button close-dialog"
+                    type="button" aria-label="Close">×</button>
+            </div>
+            <div id="inquiry-summary"></div>
+            <p data-i18n="form.unconfirmed" class="fineprint">This is an inquiry, not a confirmed booking.</p>
+            <div class="dialog-actions"><button data-i18n="form.email" id="send-email" class="button solid">Open
+                    email</button><button data-i18n="form.wa" id="send-wa" class="button outline">Open
+                    WhatsApp</button><button data-i18n="form.print" id="print-inquiry" class="button outline">Print /
+                    save PDF</button><button data-i18n="form.edit" class="close-dialog link">Edit</button></div>
+            <p id="form-status" role="status"></p>
+        </dialog>
+    </main>
+    <footer class="footer">
+        <div class="wrap footer-main">
+            <div><a href="index.html" class="brand footer-logo">aunim<span>.</span><small>PHOTOGRAPHY</small></a>
+                <p data-i18n="foot.copy" class="">For love in all its forms.</p>
+            </div>
+            <div class="footer-links"><a data-i18n="nav.portfolio" href="portfolio.html" class="link">Stories</a><a
+                    data-i18n="nav.prices" href="prices.html" class="link">Investment</a><a data-i18n="nav.about"
+                    href="about.html" class="link">About</a><a data-i18n="nav.contact" href="contact.html"
+                    class="link">Contact</a></div>
+            <div class="footer-links"><a data-contact="instagram" target="_blank" rel="noopener noreferrer">Instagram
+                    ↗</a><a data-contact="email">Email ↗</a><a data-contact="whatsapp" target="_blank"
+                    rel="noopener noreferrer">WhatsApp ↗</a></div>
         </div>
-        <div class="form-row">
-          <div class="field">
-            <label for="location">Venue / City</label>
-            <input type="text" id="location" name="location" placeholder="e.g. Copenhagen, or Dhaka">
-          </div>
-          <div class="field">
-            <label for="package">Package</label>
-            <select id="package" name="package">
-              <option value="intimate">The Intimate Story</option>
-              <option value="signature" selected>The Signature Day</option>
-              <option value="editorial">The Editorial Feature</option>
-              <option value="unsure">Not sure yet / need guidance</option>
-            </select>
-          </div>
-        </div>
-        <div class="field">
-          <label for="guests">Estimated Guests</label>
-          <input type="text" id="guests" name="guests" inputmode="numeric" pattern="[0-9]*" maxlength="5" placeholder="e.g. 150">
-        </div>
-        <div class="field">
-          <label for="message">Tell me about your day</label>
-          <textarea id="message" name="message" placeholder="Venue, timeline, cultural traditions, anything that helps me understand your day..."></textarea>
-        </div>
-        <div class="form-actions">
-          <button type="submit" class="btn btn-primary">Preview My Inquiry</button>
-        </div>
-        <p class="form-hint">A preview will open so you can check everything before sending — nothing is submitted automatically.</p>
-      </form>
-    </div>
-
-  </div>
-</section>
-
-<!-- ================= PREVIEW MODAL ================= -->
-<div class="modal-overlay" id="previewOverlay">
-  <div class="modal">
-    <button class="modal-close" id="previewClose" aria-label="Close preview">&times;</button>
-    <span class="eyebrow">Booking Preview</span>
-    <h3 style="margin-top:10px">Here's what will be sent</h3>
-    <div id="bookingPreview"></div>
-    <div class="modal-actions">
-      <div class="row">
-        <button class="btn btn-outline" id="downloadBtn">Download PDF</button>
-        <button class="btn btn-ghost" id="editBtn">Edit Details</button>
-      </div>
-      <div class="row">
-        <button class="btn btn-primary" id="sendEmailBtn">Send via Email</button>
-        <button class="btn btn-wa" id="sendWaBtn">Send via WhatsApp</button>
-      </div>
-    </div>
-  </div>
-</div>
-
-<footer class="site-footer">
-  <div class="footer-top">
-    <div class="footer-brand">
-      <a href="index.html" class="brand">Aunim <small>Photography</small></a>
-      <p>Editorial wedding photography rooted in Dhaka, now based in Denmark. Available for weddings across Europe and South Asia.</p>
-      <div class="footer-social">
-        <a href="#" data-ig-link target="_blank" aria-label="Instagram"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
-        <a href="#" data-fb-link target="_blank" aria-label="Facebook"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 9h3V6h-3c-2 0-3.5 1.5-3.5 3.5V12H8v3h2.5v6h3v-6H16l.5-3h-3V9.7c0-.4.3-.7.7-.7z"/></svg></a>
-        <a href="#" data-threads-link target="_blank" aria-label="Threads"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c5 0 7.5 3 7.5 7.5S17 20 12 20c-3.5 0-6-1.6-6-4.2 0-2.5 2.2-3.8 5.3-3.8 1.4 0 2.7.3 3.5.7 0-2-1-3.3-3-3.3-1.3 0-2.3.5-3 1.4"/></svg></a>
-      </div>
-    </div>
-    <div class="footer-col">
-      <h4>Explore</h4>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="prices.html">Prices</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <div class="footer-col">
-      <h4>Studio</h4>
-      <a href="#" data-email-link data-email-text="true">hello@aunimphotography.com</a>
-      <a href="#" data-wa-link target="_blank">WhatsApp</a>
-    </div>
-    <div class="footer-col">
-      <h4>Based In</h4>
-      <p>Dhaka, Bangladesh</p>
-      <p>Relocating to Denmark, 2026</p>
-      <p>Available worldwide for travel</p>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>&copy; <span data-year></span> Mahdiuzzaman Aunim Photography. All rights reserved.</span>
-    <span class="credit">Made with <b>&hearts;</b> Ramisha</span>
-  </div>
-</footer>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-<script src="js/main.js"></script>
+        <div class="wrap footer-bottom"><span>© <span data-year></span> Aunim Photography</span><span
+                data-i18n="foot.location">Denmark · Bangladesh · Worldwide</span><span>Made with ♥ Ramisha</span></div>
+    </footer>
 </body>
+
 </html>

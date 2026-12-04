@@ -1,191 +1,146 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="light">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Prices | Mahdiuzzaman Aunim Photography</title>
-<meta name="description" content="Wedding photography packages by Mahdiuzzaman Aunim, with live currency conversion for couples booking from Denmark, Europe, or Bangladesh.">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="css/style.css">
-<script>
-  // Defined inline (not in main.js) so it exists before any <img onerror> fires
-  window.handlePhotoError = function (imgEl) {
-    var wrap = imgEl.closest(".photo");
-    if (wrap) wrap.classList.add("img-missing");
-  };
-</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Wedding photography package information.">
+    <meta name="color-scheme" content="light dark">
+    <title>Investment | Aunim Photography</title>
+    <link rel="icon" href="images/favicon.svg">
+    <script src="js/preferences.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/translations.js"></script>
+    <script defer src="js/config.js"></script>
+    <script defer src="js/main.js"></script>
 </head>
-<body>
 
-<header class="site-header">
-  <a href="index.html" class="brand">Aunim <small>Photography</small></a>
-  <nav class="nav-links">
-    <a href="index.html">Home</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="prices.html" class="active">Prices</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-    <a href="contact.html" class="btn btn-teal nav-book">Book Now</a>
-  </nav>
-  <div class="nav-right">
-    <a href="contact.html" class="btn btn-primary">Book Now</a>
-    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-  </div>
-</header>
-
-<section class="section about-hero bg-beige reveal">
-  <div class="section-inner">
-    <span class="eyebrow">Investment</span>
-    <h1 style="font-size:clamp(2.4rem,5vw,3.6rem)">Packages built for<br class="italic"> honest storytelling.</h1>
-    <p class="lede">Every package includes full-day coverage, editorial editing, and a private online gallery. Prices below convert automatically for couples booking from anywhere.</p>
-  </div>
-</section>
-
-<section class="section bg-cream reveal">
-  <div class="section-inner">
-
-    <div class="currency-bar">
-      <span class="label">Prices shown in</span>
-      <div class="currency-select-wrap">
-        <select id="currencySelect">
-          <option value="DKK">DKK — Danish Krone</option>
-          <option value="USD">USD — US Dollar</option>
-          <option value="EUR">EUR — Euro</option>
-          <option value="GBP">GBP — British Pound</option>
-          <option value="BDT">BDT — Bangladeshi Taka</option>
-        </select>
-        <span class="rate-status" id="rateStatus">Loading rates…</span>
-      </div>
-    </div>
-
-    <div class="pricing-grid">
-
-      <div class="price-card">
-        <span class="price-tag">Elopements &amp; Intimate Days</span>
-        <h3>The Intimate Story</h3>
-        <div class="price-amount" data-price-usd="1200">$ 1,200</div>
-        <p class="price-desc">For elopements, courthouse days, and intimate celebrations under 40 guests.</p>
-        <ul class="price-list">
-          <li>Up to 6 hours of coverage</li>
-          <li>One photographer (Aunim, personally)</li>
-          <li>300+ edited, high-resolution images</li>
-          <li>Private online gallery for download</li>
-          <li>Complimentary pre-wedding consultation call</li>
-        </ul>
-        <a href="contact.html" class="btn btn-outline btn-block">Enquire</a>
-      </div>
-
-      <div class="price-card featured">
-        <span class="price-tag">Most Booked</span>
-        <h3>The Signature Day</h3>
-        <div class="price-amount" data-price-usd="2200">$ 2,200</div>
-        <p class="price-desc">Full-day editorial coverage for weddings and receptions, in Denmark or Dhaka.</p>
-        <ul class="price-list">
-          <li>Up to 10 hours of coverage</li>
-          <li>Two photographers</li>
-          <li>600+ edited, high-resolution images</li>
-          <li>Cinematic highlight reel (60–90 sec)</li>
-          <li>Private online gallery + print release</li>
-          <li>Engagement mini-session included</li>
-        </ul>
-        <a href="contact.html" class="btn btn-primary btn-block">Enquire</a>
-      </div>
-
-      <div class="price-card">
-        <span class="price-tag">Multi-Day &amp; Destination</span>
-        <h3>The Editorial Feature</h3>
-        <div class="price-amount" data-price-usd="3400">$ 3,400</div>
-        <p class="price-desc">For multi-event weddings — Holud, Nikkah, Reception — or destination celebrations across Europe.</p>
-        <ul class="price-list">
-          <li>Up to 3 full days of coverage</li>
-          <li>Two photographers + second-day support</li>
-          <li>1,000+ edited, high-resolution images</li>
-          <li>Cinematic film (3–5 min)</li>
-          <li>Fine-art printed album</li>
-          <li>Travel &amp; accommodation included in Europe</li>
-        </ul>
-        <a href="contact.html" class="btn btn-outline btn-block">Enquire</a>
-      </div>
-
-    </div>
-
-    <p class="pricing-note">Rates convert using live exchange data where available, with an approximate offline fallback. A 25% deposit secures your date; the remaining balance is due before the wedding. Travel outside Denmark &amp; Bangladesh is quoted separately.</p>
-  </div>
-</section>
-
-<section class="section-tight bg-beige reveal">
-  <div class="section-inner">
-    <div class="section-head center">
-      <span class="eyebrow">Good to Know</span>
-      <h2>A few honest answers</h2>
-    </div>
-    <div class="value-grid">
-      <div class="value-card">
-        <b>How many weddings do you take?</b>
-        A limited number each season, so every couple gets full attention before, during, and after the day.
-      </div>
-      <div class="value-card">
-        <b>Do you travel outside Denmark?</b>
-        Yes — I'm based in Denmark and available across Europe, with regular travel back to Dhaka for South Asian weddings.
-      </div>
-      <div class="value-card">
-        <b>When will we get our photos?</b>
-        Sneak peeks within 72 hours, full galleries within 4–6 weeks depending on the season.
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section bg-teal cta-banner reveal">
-  <div class="section-inner">
-    <div class="section-head center">
-      <span class="eyebrow" style="color:var(--pink)">Let's Talk Numbers</span>
-      <h2>Still deciding on a package?</h2>
-      <p class="lede" style="margin:0 auto; color:var(--teal-tint)">Send a quick message and I'll help you find the right fit for your day.</p>
-    </div>
-    <div class="cta-banner-actions">
-      <a href="contact.html" class="btn btn-primary">Get a Custom Quote</a>
-      <a href="#" data-wa-link target="_blank" class="btn btn-ghost">Ask on WhatsApp</a>
-    </div>
-  </div>
-</section>
-
-<footer class="site-footer">
-  <div class="footer-top">
-    <div class="footer-brand">
-      <a href="index.html" class="brand">Aunim <small>Photography</small></a>
-      <p>Editorial wedding photography rooted in Dhaka, now based in Denmark. Available for weddings across Europe and South Asia.</p>
-      <div class="footer-social">
-        <a href="#" data-ig-link target="_blank" aria-label="Instagram"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
-        <a href="#" data-fb-link target="_blank" aria-label="Facebook"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 9h3V6h-3c-2 0-3.5 1.5-3.5 3.5V12H8v3h2.5v6h3v-6H16l.5-3h-3V9.7c0-.4.3-.7.7-.7z"/></svg></a>
-        <a href="#" data-threads-link target="_blank" aria-label="Threads"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c5 0 7.5 3 7.5 7.5S17 20 12 20c-3.5 0-6-1.6-6-4.2 0-2.5 2.2-3.8 5.3-3.8 1.4 0 2.7.3 3.5.7 0-2-1-3.3-3-3.3-1.3 0-2.3.5-3 1.4"/></svg></a>
-      </div>
-    </div>
-    <div class="footer-col">
-      <h4>Explore</h4>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="prices.html">Prices</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <div class="footer-col">
-      <h4>Studio</h4>
-      <a href="#" data-email-link data-email-text="true">hello@aunimphotography.com</a>
-      <a href="#" data-wa-link target="_blank">WhatsApp</a>
-    </div>
-    <div class="footer-col">
-      <h4>Based In</h4>
-      <p>Dhaka, Bangladesh</p>
-      <p>Relocating to Denmark, 2026</p>
-      <p>Available worldwide for travel</p>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>&copy; <span data-year></span> Mahdiuzzaman Aunim Photography. All rights reserved.</span>
-    <span class="credit">Made with <b>&hearts;</b> Ramisha</span>
-  </div>
-</footer>
-
-<script src="js/main.js"></script>
+<body data-page="prices"><a data-i18n="skip" href="#main" class="skip">Skip to content</a>
+    <header class="header">
+        <div class="header-inner"><a href="index.html" class="brand"
+                aria-label="Aunim Photography">aunim<span>.</span><small>PHOTOGRAPHY</small></a>
+            <nav id="nav" class="nav" aria-label="Main navigation"><a data-i18n="nav.index" href="index.html">Home</a><a
+                    data-i18n="nav.portfolio" href="portfolio.html">Stories</a><a data-i18n="nav.prices"
+                    href="prices.html" aria-current="page">Investment</a><a data-i18n="nav.about"
+                    href="about.html">About</a><a data-i18n="nav.contact" href="contact.html">Contact</a></nav>
+            <div class="tools">
+                <div class="languages" role="group" aria-label="Language"><button type="button" data-lang="en"
+                        aria-label="English">EN</button><span>/</span><button type="button" data-lang="da"
+                        aria-label="Dansk">DA</button></div><button class="icon-button theme-toggle" type="button"
+                    aria-label="Switch theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.4">
+                        <circle cx="12" cy="12" r="4" />
+                        <path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2" />
+                    </svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                        <path d="M20.5 15.3A9 9 0 0 1 8.7 3.5 9 9 0 1 0 20.5 15.3Z" />
+                    </svg></button><button class="icon-button menu-toggle" aria-controls="nav" aria-expanded="false"
+                    aria-label="Open menu"><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+    <main id="main">
+        <section class="pagehead wrap">
+            <p data-i18n="price.k" class="eyebrow">03 / Investment</p>
+            <h1 data-i18n="price.h" class="">An investment in memory.</h1>
+            <p data-i18n="price.p" class="lede">Three starting points, with room to make the experience yours.</p>
+        </section>
+        <section class="wrap prices">
+            <div class="currency"><label data-i18n="currency.label" for="currency">Display currency</label><select
+                    id="currency">
+                    <option>DKK</option>
+                    <option>EUR</option>
+                    <option>USD</option>
+                    <option>GBP</option>
+                    <option>BDT</option>
+                </select><span id="rate-status" role="status"></span></div>
+            <div class="price-grid">
+                <article class="price-card"><span class="number">01 /</span>
+                    <h2 data-i18n="package.intimate" class="">The intimate story</h2>
+                    <p class="amount" data-usd="1200">USD 1,200</p>
+                    <p data-i18n="price.intimate.desc" class="">A few hours for the moments that matter.</p>
+                    <ul>
+                        <li data-i18n="price.intimate.f0">Up to 6 hours</li>
+                        <li data-i18n="price.intimate.f1">One photographer</li>
+                        <li data-i18n="price.intimate.f2">Edited digital gallery</li>
+                        <li data-i18n="price.intimate.f3">Planning conversation</li>
+                    </ul><a data-i18n="price.ask" href="contact.html?package=intimate" class="button outline">Inquire
+                        ↗</a>
+                </article>
+                <article class="price-card"><span class="number">02 /</span>
+                    <h2 data-i18n="package.signature" class="">The signature day</h2>
+                    <p class="amount" data-usd="2200">USD 2,200</p>
+                    <p data-i18n="price.signature.desc" class="">A full celebration, from the first moments to the last.
+                    </p>
+                    <ul>
+                        <li data-i18n="price.signature.f0">Up to 10 hours</li>
+                        <li data-i18n="price.signature.f1">Two photographers</li>
+                        <li data-i18n="price.signature.f2">Edited digital gallery</li>
+                        <li data-i18n="price.signature.f3">Engagement mini-session</li>
+                    </ul><a data-i18n="price.ask" href="contact.html?package=signature" class="button outline">Inquire
+                        ↗</a>
+                </article>
+                <article class="price-card"><span class="number">03 /</span>
+                    <h2 data-i18n="package.editorial" class="">The editorial feature</h2>
+                    <p class="amount" data-usd="3400">USD 3,400</p>
+                    <p data-i18n="price.editorial.desc" class="">For multi-day celebrations and journeys further afield.
+                    </p>
+                    <ul>
+                        <li data-i18n="price.editorial.f0">Up to 3 days</li>
+                        <li data-i18n="price.editorial.f1">Two photographers</li>
+                        <li data-i18n="price.editorial.f2">Edited digital gallery</li>
+                        <li data-i18n="price.editorial.f3">Fine-art album</li>
+                    </ul><a data-i18n="price.ask" href="contact.html?package=editorial" class="button outline">Inquire
+                        ↗</a>
+                </article>
+            </div>
+            <p data-i18n="price.note" class="fineprint">Illustrative starting prices and inclusions — final details are
+                agreed individually. Converted amounts are estimates, not confirmed quotes.</p>
+        </section>
+        <section class="wrap faq">
+            <p data-i18n="faq.k" class="eyebrow">A few useful details</p>
+            <h2 data-i18n="faq.h" class="">Before we begin.</h2>
+            <details>
+                <summary data-i18n="faq.q0">Do you travel?</summary>
+                <p data-i18n="faq.a0" class="">Tell me where you are planning your celebration. Travel and logistics can
+                    be discussed in your quote.</p>
+            </details>
+            <details>
+                <summary data-i18n="faq.q1">How do we book?</summary>
+                <p data-i18n="faq.a1" class="">Send an inquiry with your date and plans. A booking is only confirmed
+                    when we have agreed the terms.</p>
+            </details>
+            <details>
+                <summary data-i18n="faq.q2">Can we tailor a package?</summary>
+                <p data-i18n="faq.a2" class="">Of course. Share the details of your day, and we can discuss the right
+                    coverage.</p>
+            </details>
+        </section>
+        <section class="cta">
+            <div class="wrap">
+                <p data-i18n="cta.k" class="eyebrow">A little beginning</p>
+                <h2 data-i18n="cta.h" class="">Let’s make something you’ll keep.</h2>
+                <p data-i18n="cta.p" class="">Tell me about the two of you, the place, the feeling. The rest can unfold
+                    from there.</p><a data-i18n="cta.b" href="contact.html" class="button solid">Tell me your story
+                    ↗</a>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap footer-main">
+            <div><a href="index.html" class="brand footer-logo">aunim<span>.</span><small>PHOTOGRAPHY</small></a>
+                <p data-i18n="foot.copy" class="">For love in all its forms.</p>
+            </div>
+            <div class="footer-links"><a data-i18n="nav.portfolio" href="portfolio.html" class="link">Stories</a><a
+                    data-i18n="nav.prices" href="prices.html" class="link">Investment</a><a data-i18n="nav.about"
+                    href="about.html" class="link">About</a><a data-i18n="nav.contact" href="contact.html"
+                    class="link">Contact</a></div>
+            <div class="footer-links"><a data-contact="instagram" target="_blank" rel="noopener noreferrer">Instagram
+                    ↗</a><a data-contact="email">Email ↗</a><a data-contact="whatsapp" target="_blank"
+                    rel="noopener noreferrer">WhatsApp ↗</a></div>
+        </div>
+        <div class="wrap footer-bottom"><span>© <span data-year></span> Aunim Photography</span><span
+                data-i18n="foot.location">Denmark · Bangladesh · Worldwide</span><span>Made with ♥ Ramisha</span></div>
+    </footer>
 </body>
+
 </html>
